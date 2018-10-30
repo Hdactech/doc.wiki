@@ -1,7 +1,7 @@
 
 ## Hdac : Transaction Innovation - IoT Contract & M2M Transaction Platform based on Blockchain
 
-Official Version 1.0.2 | Copyright @HdacTech.AG November 2017. 
+Official Version 1.1.0 | Copyright @HdacTech.AG November 2017. 
 
 
 Please contact the authors with questions or comments at: support@hdac.io 
