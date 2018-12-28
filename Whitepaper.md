@@ -1,7 +1,7 @@
 
 ## Hdac : Transaction Innovation - IoT Contract & M2M Transaction Platform based on Blockchain
 
-Official Version 1.1.0 | Copyright @HdacTech.AG November 2017. 
+Official Version 1.2.0 | Copyright @HdacTech.AG December 2018. 
 
 
 Please contact the authors with questions or comments at: support@hdac.io 
@@ -334,13 +334,11 @@ The Hdac ePoW consensus algorithm will support a variety of technical methods fo
 
 ## Enhancing Quantum Random Number Security
 
-Blockchain-based platforms have already been verified with high security. The private key, public key, and wallet address used in blockchain based transactions are created using a pseudo random number. In recent cases, a pseudo random number security vulnerability has been found by analyzing the patterns of pseudo random numbers and creating values for specific purposes. There have been various attempts to compensate for these weaknesses, and a quantum random number method has emerged that cannot be analyzed theoretically. Hdac proposes a method to replace random number generation with quantum random numbers for a private blockchains.
+Blockchain uses pseudo random numbers when creating private keys, public keys, and wallet addresses. The wallet addresses created by this process are represented by hash values through SHA256 hashing. Also, according to the notation, the starting letter of the address is composed as follows, and Hdac uses “H.” In this way, different characters in the first character of each address can be regarded as a kind of protection system that prevents a specific user from sending transaction with a different blockchain. If a specific blockchain uses the same initials, there may be transmission errors due to other blockchains because the first character of the address will be duplicated. Hdac therefore added the string “Hdac” to the checksum to prevent this.
 
 ![figure 8](https://user-images.githubusercontent.com/33046025/33250599-e2751836-d374-11e7-9941-5041ebf877b9.png)
 
 Figure 8. Enhanced device security using quantum random numbers
-
-Blockchain-based platforms have already been verified with high security. The private key, public key, and wallet address used in blockchain based transactions are created using a pseudo random number. In recent cases, a pseudo random number security vulnerability has been found by analyzing the patterns of pseudo random numbers and creating values for specific purposes. There have been various attempts to compensate for these weaknesses, and a quantum random number method has emerged that cannot be analyzed theoretically. Hdac proposes a method to replace random number generation with quantum random numbers for a private blockchains.
 
 ## HDAC Generating, Mining and the Mining Result
 
