@@ -1,7 +1,7 @@
 
 ## Hdac : Transaction Innovation - IoT Contract & M2M Transaction Platform based on Blockchain
 
-Official Version 1.2.0 | Copyright @HdacTech.AG December 2018. 
+Official Version 1.2.1 | Copyright @HdacTech.AG December 2018. 
 
 
 Please contact the authors with questions or comments at: support@hdac.io 
@@ -346,7 +346,7 @@ Blockchain uses pseudo random numbers when creating private keys, public keys, a
 
 Compared with Bitcoin, Hdac’s issuance policy is as follows.
 
-The first block rewards begins with 5,000 HDAC, then it has been decided by vote to reduce the rewards to 2,500 HDAC from 150,000th block and to 500 HDAC from 183,400th block. The total supply of HDAC has also reduced to 2,850,000,000 HDAC from 12,000,000,000 HDAC. The block generation cycle is 3 minutes, and halving is set to reduce the mining result by half for every 1,032,000 blocks. That is, the mining result is reduced by half approximately every 71 months since the Genesis block is created. However, by vote, the halving period and the amount of block rewards could be adjusted  due to the application of Hdac blockchain, increase in dApp partners, and demand by the industries. 7% of the HDACs will be used for creating platform, and an ecosystem to implement Hdac technology, boost its transaction, and also for liquidity management, and also for various business activities. Another 7% will be distributed to participants who donated to the Hdac Technology AG. 
+The first block rewards begins with 5,000 HDAC, then it has been decided by vote to reduce the rewards to 2,500 HDAC from 150,000th block and to 500 HDAC from 183,400th block. The total supply of HDAC has also reduced to 2,850,000,000 HDAC from 12,000,000,000 HDAC. The block generation cycle is 3 minutes, and halving is set to reduce the mining result by half for every 1,032,000 blocks. That is, the mining result is reduced by half approximately every 71 months since the Genesis block is created. However, by vote, the halving period and the amount of block rewards could be adjusted  due to the application of Hdac blockchain, increase in dApp partners, and demand by the industries. 7% from first set total supply of 12,000,000,000 HDACs will be used for creating platform and ecosystem using Hdac technology, boosting transaction, liquidity management, and also for various business activities. Another 7% will be distributed to participantswho donated to the Hdac Technology AG. 
 
 Such a mechanism is a policy intended to maintain the intrinsic value of the HDAC by reducing its supply. The total amount of HDAC generated is fixed, rather than inflationary HDACs where the generated asset increases to infinity and the asset value declines. It is important to see if the equilibrium price can be maintained at the point where the buyer and the seller’s stocking instincts meet.
 
